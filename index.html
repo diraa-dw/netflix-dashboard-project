@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Data Visualization Project</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 34px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    nav {
+      background: #3376a3;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      width: 90%;
+      max-width: 1250px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #3376a3;
+      margin-top: 0;
+    }
+
+    .tableau-box {
+      margin-top: 20px;
+      min-height: 760px;
+      overflow-x: auto;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      background: #fff;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Analisis Visualisasi Data Film Netflix</h1>
+    <p>Project Data Visualization menggunakan Tableau Public dengan Framework SCR</p>
+  </header>
+
+  <nav>
+    <a href="#situation">Situation</a>
+    <a href="#complication">Complication</a>
+    <a href="#resolution">Resolution</a>
+  </nav>
+
+  <section id="situation">
+    <h2>1. Situation</h2>
+    <p>
+      Dashboard ini menampilkan gambaran umum dataset film Netflix berdasarkan total film,
+      rata-rata popularitas, rata-rata rating, tren tahun rilis, genre dominan, dan bahasa asli film.
+    </p>
+
+    <div class="tableau-box">
+      <div class='tableauPlaceholder' id='viz1781711890118' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 - Situation ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard1-Situation&#47;Dashboard1-Situation&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Dashboard1-Situation&#47;Dashboard1-Situation' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard1-Situation&#47;Dashboard1-Situation&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1781711890118');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='820px';vizElement.style.maxWidth='1220px';vizElement.style.width='100%';vizElement.style.height='887px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='820px';vizElement.style.maxWidth='1220px';vizElement.style.width='100%';vizElement.style.height='887px';} else { vizElement.style.width='100%';vizElement.style.height='1327px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+    </div>
+  </section>
+
+  <section id="complication">
+    <h2>2. Complication</h2>
+    <p>
+      Dashboard ini menunjukkan ketimpangan distribusi film berdasarkan genre, bahasa,
+      rating, dan popularitas. Beberapa genre memiliki jumlah film dominan, tetapi tidak selalu
+      memiliki rating atau popularitas tertinggi.
+    </p>
+
+    <div class="tableau-box">
+      <div class='tableauPlaceholder' id='viz1781711942612' style='position: relative'><noscript><a href='#'><img alt='Dashboard 2 - Complication ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard2-Complication&#47;Dashboard2-Complication&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Dashboard2-Complication&#47;Dashboard2-Complication' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard2-Complication&#47;Dashboard2-Complication&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1781711942612');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1120px';vizElement.style.minHeight='887px';vizElement.style.maxHeight='987px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1120px';vizElement.style.minHeight='887px';vizElement.style.maxHeight='987px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1527px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+    </div>
+  </section>
+
+  <section id="resolution">
+    <h2>3. Resolution</h2>
+    <p>
+      Dashboard ini mengelompokkan film berdasarkan rating dan popularitas. Film dengan rating
+      tinggi dan popularitas tinggi dapat menjadi konten unggulan. Film dengan rating tinggi tetapi
+      popularitas rendah dapat diprioritaskan untuk promosi. Genre dengan rata-rata popularitas tinggi
+      dapat menjadi fokus strategi pengembangan konten.
+    </p>
+
+    <div class="tableau-box">
+      <div class='tableauPlaceholder' id='viz1781711970776' style='position: relative'><noscript><a href='#'><img alt='Dashboard 3 - Resolution ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard3-Resolution&#47;Dashboard3-Resolution&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Dashboard3-Resolution&#47;Dashboard3-Resolution' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Da&#47;Dashboard3-Resolution&#47;Dashboard3-Resolution&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1781711970776');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='1120px';vizElement.style.maxWidth='1220px';vizElement.style.width='100%';vizElement.style.height='887px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='1120px';vizElement.style.maxWidth='1220px';vizElement.style.width='100%';vizElement.style.height='887px';} else { vizElement.style.width='100%';vizElement.style.height='1477px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+    </div>
+  </section>
+
+  <footer>
+    <p>Data Source: Kaggle Netflix Movies and TV Shows Data Analysis</p>
+    <p>Created by Kelompok 13 for Data Visualization Final Project</p>
+  </footer>
+
+</body>
+</html>
